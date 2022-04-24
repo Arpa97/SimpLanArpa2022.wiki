@@ -15,7 +15,7 @@ Al suo interno possiamo trovare i metodi:
 ## Esempio 2
 <img width="1095" alt="Schermata 2022-04-24 alle 18 39 35" src="https://user-images.githubusercontent.com/28450128/164986857-1d3a525b-a2a5-4cb1-959d-671a01fdcac6.png">
 
-#Esercizio 2
+# Esercizio 2
 Il secondo esercizio consisteva nel creare la symbol table, implementata in questo caso come una lista di tabelle hash. Il suo scopo è quello di riconoscere:
 - funzioni/variabili non dichiarate.
 - dichiarazioni multiple di funzioni/variabili nello stesso en-
